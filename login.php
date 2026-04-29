@@ -53,7 +53,7 @@ if ($error) {
 <h1 class="text-center">Login to Website</h1>
 
 <div class="container my-4">
-    <form action="/Microproject/login.php" method="post">
+    <form action="" method="post">
         <div class="form-group">
             <label for="username" class="form-label">User Name</label>
             <input type="email" class="form-control" id="username" name="username" aria-describedby="emailHelp">

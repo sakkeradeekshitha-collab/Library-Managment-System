@@ -3,20 +3,20 @@
 $showAlert = false;
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    include '../Components/_dbconnect2.php';
+    include '../Components/_dbconnect.php';
 
     $bookname = $_POST["bookname"];
     $author = $_POST["author"];
         // Check if bookname already exists
     $checkbooknameQuery = "SELECT * FROM `books` WHERE `bookname` = '$bookname'";
-    $checkbooknameResult = mysqli_query($con, $checkbooknameQuery);
+    $checkbooknameResult = mysqli_query($conn, $checkbooknameQuery);
     if (!empty($author)) {
 
 
         $sql = "INSERT INTO `books` (`bookname`, `author`) VALUES ('$bookname', '$author')";
 
         // SQL query execution for connecting and transferring the data to the database
-        $result = mysqli_query($con, $sql);
+        $result = mysqli_query($conn, $sql);
 
         if ($result) {
             $showAlert = true;
@@ -53,7 +53,7 @@ if ($showAlert) {
 <h1 class="text-center">Add Books</h1>
 
 <div class="container my-4">
-    <form action="/Microproject/Books/insert.php" method="post">
+    <form action="" method="post">
         <div class="form-group">
             <label for="bookname" class="form-label"style="font-weight: bold;">Bookname</label>
             <input type="text" class="form-control" id="bookname" name="bookname" aria-describedby="emailHelp">

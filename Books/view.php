@@ -1,8 +1,8 @@
 <?php
 
-require_once('../Components/_dbconnect2.php');
+require_once('../Components/_dbconnect.php');
 $query = "select * from books";
-$result = mysqli_query($con,$query);
+$result = mysqli_query($conn ,$query);
 
 ?>
 

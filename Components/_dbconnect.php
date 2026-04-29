@@ -10,4 +10,4 @@ $conn = mysqli_connect($server, $username, $password, $database);
 // }
 
 // echo "Connected successfully";
-// ?>
+ ?>
